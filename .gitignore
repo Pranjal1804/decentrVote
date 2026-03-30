@@ -1,0 +1,9 @@
+node_modules/
+build/
+ptau/
+keys/
+cache/
+artifacts/
+dist/
+.env
+*.log

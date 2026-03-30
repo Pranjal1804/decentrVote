@@ -1,0 +1,21 @@
+{
+  "name": "zk-voting-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decentralized Voting System with zk-SNARKs on Ethereum",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "circuits:compile": "cd packages/circuits && bash scripts/compile.sh",
+    "circuits:setup": "cd packages/circuits && bash scripts/setup.sh",
+    "contracts:compile": "cd packages/contracts && npx hardhat compile",
+    "contracts:test": "cd packages/contracts && npx hardhat test",
+    "contracts:deploy": "cd packages/contracts && npx hardhat run scripts/deploy.js --network localhost",
+    "contracts:node": "cd packages/contracts && npx hardhat node",
+    "frontend:dev": "cd packages/frontend && npm run dev",
+    "frontend:build": "cd packages/frontend && npm run build"
+  },
+  "author": "ZK-Voting Team",
+  "license": "MIT"
+}

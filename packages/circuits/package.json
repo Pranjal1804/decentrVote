@@ -1,0 +1,15 @@
+{
+    "name": "@zk-voting/circuits",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Circom ZK circuits for the voting system",
+    "scripts": {
+        "compile": "bash scripts/compile.sh",
+        "setup": "bash scripts/setup.sh",
+        "generate:input": "node scripts/generate_input.js"
+    },
+    "dependencies": {
+        "circomlib": "^2.0.5",
+        "snarkjs": "^0.7.4"
+    }
+}
